@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAVEUR CONSULTING AND SERVICES</title>
+    <link rel="stylesheet" href="images/logo.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="lib/animate.min.css">
+</head>
+<body style="background-color: rgb(216, 197, 169);">
+  <style>
+    
+  /* NAVBAR */
+  .navbar {
+  background: rgba(0,0,0,0.6);
+  backdrop-filter: blur(10px);
+  }
+
+  </style>
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top wow fadeIn">
+  <div class="container">
+    <a class="navbar-brand" href="#">
+      <div class="ms-5 d-flex">
+        <img src="images/logo.png" width="40" height="40" class="bg-light rounded-circle">
+        <h6 class="text-dark ms-1 mt-1 font-monospace">Faveur Consulting And <span style="color: rgb(16, 30, 223);">Services</span></h6>
+      </div>
+    </a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link font-monospace wow fadeIn" data-wow-delay="0,1s" href="index.html">Accueil</a></li>
+        <li class="nav-item"><a class="nav-link font-monospace wow fadeIn" data-wow-delay="0,1s" href="#offres">Destinations</a></li>
+        <li class="nav-item"><a class="nav-link font-monospace wow fadeIn" data-wow-delay="0,1s" href="#">Contact</a></li>
+        <li class="nav-item"><a class="btn btn-primary ms-2" href="#">Connexion</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+    <!--la barre de navigation-->
+    
+    <!--section de l'accueil-->
+    <section class="container-fluid pt-0 mt-0" id="Home">
+        <div class="row">
+            <div class="col-lg-8 bg-dark text-dark" style="background-image: url('images/b.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 700px;">
+                <div style="margin-top: 210px; margin-left: 50px;">
+                    <center><p class="bg-primary p-1 m rounded-pill text-dark wow fadeInUp" style="box-shadow: 3px 5px 5px rgb(0, 0, 0,0.5);" data-wow-delay="0,2">Votre voyage mérite un expert</p></center>
+
+                    <div class="wow fadeInUp" data-wow-delay="1s">
+                        <h2 class="fw-bold font-monospace text-dark"> Votre voyage en toute <span class="text-primary">sérénité</span>, de  Kinshasa au Monde</h1>
+                        <p class="fst-italic text-dark">Vols, hotel,visas et circuits sur-mesure depuis Kinshasa</p>
+                        <a href="#" class="btn btn-primary p-2" style="box-shadow: 3px 5px 5px rgb(0, 0, 0,0.5);">Nos services</a>
+                        <a href="#" class="btn btn-primary p-2" style="box-shadow: 3px 5px 5px rgb(0, 0, 0,0.5);">Réserver</a>
+                    </div>
+
+                    <div class="text-dark wow fadeInUp" data-wow-delay="0,2">
+                        <div class="row mt-4 w-50">
+                            <div class="col-lg-3" style="border-right: 1px solid rgb(0, 0, 0);">
+                                <h4>1000$</h4>
+                                <p class="small text-dark">Etude</p>
+                            </div>
+                             <div class="col-lg-3" style="border-right: 1px solid rgb(0, 0, 0);">
+                                <h4>1500$</h4>
+                                <p class="small text-dark">Tourisme</p>
+                            </div>
+                             <div class="col-lg-3" style="border-right: 1px solid rgb(0, 0, 0);">
+                                <h4>500$</h4>
+                                <p class="small text-dark">Affaires</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>    
+            </div>
+
+            <!--formulaire-->
+            <div class="col-lg-4" style="height: 700px ; background-color: rgb(248, 247, 247);">
+                <div style="margin-top: 100px; margin-left: 40px;">
+                <div class="container wow fadeInDown" data-wow-delay="1s">  
+                    <form> 
+                        <fieldset class="rounded-3 mb-2 px-3" style="background-color: rgb(34, 19, 243); box-shadow: 3px 5px 5px rgb(0, 0, 0,0.5);"> 
+                            <legend class="font-monospace"><center>Coordonées</center></legend> 
+                                <div class="form-group font-monospace"> 
+                                    <label for="text"></label> 
+                                        <input type="text" class="form-control" id="Nom" placeholder="Nom"> 
+                                </div>
+                                <div class="form-group font-monospace"> 
+                                    <label for="email"></label> 
+                                        <input type="email" class="form-control" id="Prénom" placeholder="Prénom"> 
+                                </div>
+                                <div class="form-group font-monospace"> 
+                                    <label for="email"></label> 
+                                        <input type="email" class="form-control" id="email" placeholder="pierre.giraud@gmail.com"> 
+                                </div> 
+                                
+                                <div class="form-group"> 
+                                    <label for="bio"></label> 
+                                    <textarea class="form-control" id="bio" rows="3" placeholder="message"></textarea> 
+                                </div>
+                                <div class="wow fadeInUp" data-wow-delay="2s">
+                                    <center>
+                                    <button type="submit" class="btn btn-dark p-2 m-3">Réserver</button>
+                                    <button type="reset" class="btn btn-dark p-2 m-3">Annuler</button>
+                                    </center>
+                                </div> 
+                        </fieldset> 
+                    </form> 
+            </div> 
+            </div>
+        </div>
+    </section>
+
+    <!--section de services du site de l'agence-->
+    <section class="container py-5">
+        <div class="row g-4">
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card h-100 text-center border-0" style="background-color: rgb(202, 29, 29); box-shadow: 3px 5px 5px rgb(0, 0, 0,0.5);">
+                    <div class="card-body">
+                        <h5 class="card-title">Visa tourisme</h5>
+                        <p class="card-text"> Voyagez pour découvrir, vous détendre et profiter de vacances à l’étranger. Durée : 30 à 90 jours.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card h-100 text-center border-0" style="background-color: rgb(199, 202, 29); box-shadow: 3px 5px 5px rgb(0, 0, 0,0.5);">
+                    <div class="card-body">
+                        <h5 class="card-title">Visa affaires</h5>
+                        <p class="card-text"> Participez à des réunions, salons ou négociations professionnelles. Accès rapide pour vos déplacements de travail.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card h-100 text-center border-0" style="background-color: rgb(58, 202, 29); box-shadow: 3px 5px 5px rgb(0, 0, 0,0.5);">
+                    <div class="card-body">
+                        <h5 class="card-title">Visa transit</h5>
+                        <p class="card-text"> Traversez légalement un pays pour rejoindre votre destination finale. Valable 24h à 72h selon le pays.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card h-100 text-center border-0" style="background-color: rgb(29, 133, 202); box-shadow: 3px 5px 5px rgb(0, 0, 0,0.5);">
+                    <div class="card-body">
+                        <h5 class="card-title">Visa visite</h5>
+                        <p class="card-text">Rendez visite à votre famille ou vos proches à l’étranger. Court séjour avec invitation possible.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--section de apropos de site web-->
+          <style>
+    body {
+      background: #f5f7fa;
+      font-family: Arial, sans-serif;
+    }
+
+    .card-custom {
+      border: none;
+      border-radius: 15px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+      transition: 0.3s;
+      overflow: hidden;
+    }
+
+    .card-custom:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+
+    .custom-img {
+      width: 100%;
+      max-height: 280px;
+      object-fit: contain; /* IMPORTANT: pas de découpe */
+      background: #fff;
+    }
+
+    .btn-custom {
+      background: #0d6efd;
+      border: none;
+      border-radius: 30px;
+      padding: 10px 20px;
+    }
+
+    .btn-custom:hover {
+      background: #0b5ed7;
+    }
+
+    iframe {
+      border-radius: 15px;
+      width: 100%;
+      height: 250px;
+      border: none;
+    }
+  </style>
+<div class="container py-5">
+  <div class="row g-4">
+
+    <!-- COLONNE GAUCHE -->
+    <div class="col-12 col-md-6">
+      <div class="card card-custom text-center p-3">
+
+        <img src="images/immeuble.jpg" class="custom-img" alt="Bâtiment">
+
+        <h5 class="mt-3">📍 ADRESSE</h5>
+        <p>67 Boulevard du 30 Juin, Gombe<br>
+        Chancellerie en face de l'ANAPI</p>
+
+        <a href="https://maps.app.goo.gl/D4bbQvoMj2VoBwWr5?g_st=ac" class="btn btn-custom">Itinéraire vers l'agence</a>
+
+        <!-- Google Map -->
+        <div class="mt-3">
+          <iframe 
+            src="https://www.google.com/maps?q=Kinshasa&output=embed">
+          </iframe>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- COLONNE DROITE -->
+    <div class="col-12 col-md-6">
+        <div class="col-lg-6">
+            <div class="card card-custom text-center p-0">
+                <img src="images/dd.jpg" class="img-fluid" alt="DG">
+                <h5 class="mt-3">A-propos du DG</h5>
+                <p>
+                     « Notre objectif est simple : vous faire voyager l’esprit tranquille. Chez nous, chaque dossier est traité avec sérieux et suivi jusqu’à l’obtention de votre visa.
+                     Faites-nous confiance pour transformer votre projet de voyage en réalité. » Héritier Ngandu, Directeur Général
+                </p>
+                    <!-- Réseaux sociaux -->
+                    <div class="d-flex justify-content-center gap-4 mb-4">
+
+                        <!-- Facebook -->
+                        <a href="https://facebook.com/tonprofil" target="_blank" class="social-icon">
+                        <i class="fab fa-facebook fa-2x"></i>
+                        </a>
+
+                        <!-- WhatsApp -->
+                        <a href="https://wa.me/243 82 89 28 791" target="_blank" class="social-icon">
+                        <i class="fab fa-whatsapp fa-2x"></i>
+                        </a>
+
+                        <!-- Gmail -->  
+                        <a href="mailto:Heritierngandu200@gmail.com.cd" class="social-icon">
+                        <i class="fa fa-envelope fa-2x"></i>
+                        </a>
+
+                    </div>
+            </div>
+        </div>
+    </div>
+        
+  </div>
+</div>
+
+
+    <!--le container de photos avec le lien et prix-->
+    <div class="container-fluid">
+  <h4 class="fw-bold mb-3"><i class="bi bi-images"></i> Découvrez les Pays Schengen</h4>
+  
+  <!-- Container qui scroll horizontal -->
+  <div class="d-flex overflow-x-auto gap-3 pb-3" style="scroll-snap-type: x mandatory;">
+    
+    <!-- Carte 1 -->
+    <div class="flex-shrink-0" style="width: 280px; scroll-snap-align: start;">
+      <div class="card border-0 shadow-sm">
+        <img src="images/suisse.jpeg" class="card-img-top" style="height: 180px; object-fit: cover;">
+        <div class="card-body p-2">
+          <h6 class="mb-0">Suisse</h6>
+          <p class="small text-muted mb-0">Les Alpes de suisses</p>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Carte 2 -->
+    <div class="flex-shrink-0" style="width: 280px; scroll-snap-align: start;">
+      <div class="card border-0 shadow-sm">
+        <img src="images/pays bas.jpg" class="card-img-top" style="height: 180px; object-fit: cover;">
+        <div class="card-body p-2">
+          <h6 class="mb-0">Pays Bas</h6>
+          <p class="small text-muted mb-0">Amsterdam</p>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Carte 3 -->
+    <div class="flex-shrink-0" style="width: 280px; scroll-snap-align: start;">
+      <div class="card border-0 shadow-sm">
+        <img src="images/h.jpg" class="card-img-top" style="height: 180px; object-fit: cover;">
+        <div class="card-body p-2">
+          <h6 class="mb-0">France</h6>
+          <p class="small text-muted mb-0">Eiffel</p>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Carte 4 -->
+    <div class="flex-shrink-0" style="width: 280px; scroll-snap-align: start;">
+      <div class="card border-0 shadow-sm">
+        <img src="images/rome.jpg" class="card-img-top" style="height: 180px; object-fit: cover;">
+        <div class="card-body p-2">
+          <h6 class="mb-0">Italy</h6>
+          <p class="small text-muted mb-0">Le Colisée,<span class="fst-italic">Amphithéatre Flavien</span></p>
+        </div>
+      </div>
+    </div>
+    
+     <div class="flex-shrink-0" style="width: 280px; scroll-snap-align: start;">
+      <div class="card border-0 shadow-sm">
+        <img src="images/bel2.jpg" class="card-img-top" style="height: 180px; object-fit: cover;">
+        <div class="card-body p-2">
+          <h6 class="mb-0">Belgique</h6>
+          <p class="small text-muted mb-0">Plage publique gratuite</p>
+        </div>
+      </div>
+    </div>
+    
+     <div class="flex-shrink-0" style="width: 280px; scroll-snap-align: start;">
+      <div class="card border-0 shadow-sm">
+        <img src="images/grece.jpg" class="card-img-top" style="height: 180px; object-fit: cover;">
+        <div class="card-body p-2">
+          <h6 class="mb-0">Grèce</h6>
+          <p class="small text-muted mb-0">Athènes</p>
+        </div>
+      </div>
+    </div>
+    
+  </div>
+</div>
+
+<!-- CSS pour belle barre de scroll -->
+<style>
+.overflow-x-auto::-webkit-scrollbar {
+  height: 8px;
+}
+.overflow-x-auto::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+.overflow-x-auto::-webkit-scrollbar-thumb {
+  background: #007FFF;
+  border-radius: 10px;
+}
+</style>
+
+    <!--le pied du site web-->
+    <footer class="bg-dark text-white pt-5 pd-3">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="fw-bold mb-3"><i class="bi bi-airplane"></i>agence</h5>
+                    <p class="text-white-50">N°1 des Visas en RDC à Kinshasa depuis 2023. Dubaï, turquie, schengen, canada, USA. Traitement rapide et sécurisé.</p>
+                    
+                        <!-- Réseaux sociaux -->
+                    <div class="d-flex justify-content-center gap-4 mb-4">
+
+                        <!-- Facebook -->
+                        <a href="https://facebook.com/tonprofil" target="_blank" class="social-icon">
+                        <i class="fab fa-facebook fa-2x"></i>
+                        </a>
+
+                        <!-- WhatsApp -->
+                        <a href="https://wa.me/243 82 89 28 791" target="_blank" class="social-icon">
+                        <i class="fab fa-whatsapp fa-2x"></i>
+                        </a>
+
+                        <!-- Gmail -->  
+                        <a href="mailto:Heritierngandu200@gmail.com.cd" class="social-icon">
+                        <i class="fa fa-envelope fa-2x"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+      <div class="col-lg-2 col-md-6">
+        <h6 class="fw-bold mb-3">Nos Visas</h6>
+        <ul class="list-unstyled">
+          <li class="mb-2"><a href="/visa-dubai" class="text-white-50 text-decoration-none">Dubaï</a></li>
+          <li class="mb-2"><a href="/visa-turquie" class="text-white-50 text-decoration-none">Turquie</a></li>
+          <li class="mb-2"><a href="/visa-schengen" class="text-white-50 text-decoration-none">Schengen</a></li>
+          <li class="mb-2"><a href="/visa-canada" class="text-white-50 text-decoration-none">Canada</a></li>
+        </ul>
+      </div>
+      
+      <!-- Col 3 : Liens utiles -->
+      <div class="col-lg-2 col-md-6">
+        <h6 class="fw-bold mb-3">Agence</h6>
+        <ul class="list-unstyled">
+          <li class="mb-2"><a href="/a-propos" class="text-white-50 text-decoration-none">À propos</a></li>
+          <li class="mb-2"><a href="/tarifs" class="text-white-50 text-decoration-none">Tarifs</a></li>
+          <li class="mb-2"><a href="/faq" class="text-white-50 text-decoration-none">FAQ</a></li>
+          <li class="mb-2"><a href="/contact" class="text-white-50 text-decoration-none">Contact</a></li>
+        </ul>
+      </div>
+      
+      <!-- Col 4 : Contact -->
+      <div class="col-lg-4 col-md-6">
+        <h6 class="fw-bold mb-3">Contact Kinshasa</h6>
+        <ul class="list-unstyled text-white-50">
+          <li class="mb-2"><i class="bi bi-geo-alt-fill text-primary"></i><span class="text-primary">Adresse </span>: 67,Boulevard du 30 juin immeuble golf, Gombe<span class="ms-4">Réf: Arré Chancellerie, en face de l'ANAPI, à coté de la DGM</span></li>
+          <li class="mb-2"><i class="bi bi-telephone-fill text-success"></i><span class="text-primary">Tél</span> : +243 82 89 28 791</li>
+          <li class="mb-2"><i class="bi bi-envelope-fill text-danger"></i><span class="text-primary">Gmail </span>: Heritierngandu200@gmail.com.cd</li>
+          <li class="mb-2"><i class="bi bi-clock-fill text-warning"></i> <span class="text-primary">Horaire </span>: Lun-Sam: 8h00 - 17h00</li>
+        </ul>
+      </div>
+      
+    </div>
+    
+    <hr class="my-4 border-secondary">
+    
+    <div class="row">
+      <div class="col-md-6 text-center text-md-start">
+        <p class="mb-0 text-white-50 small">© 2026 FAVEUR CONSULTING AND SERVICES en RDC. Tous droits réservés.</p>
+      </div>
+      <div class="col-md-6 text-center text-md-end">
+        <a href="/mentions-legales" class="text-white-50 text-decoration-none small me-3">Mentions légales</a>
+        <a href="/confidentialite" class="text-white-50 text-decoration-none small">Confidentialité</a>
+      </div>
+    </div>
+
+  </div>
+</footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/jquery.min.js"></script>
+    <script src="lib/wow.min.js"></script>
+    <script src="lib/main.js"></script>
+</body>
+</html>
